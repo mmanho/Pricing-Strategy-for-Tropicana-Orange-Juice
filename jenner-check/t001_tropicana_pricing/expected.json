@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-02T11:09:09.661023Z",
+  "_captured_run_id": "r_a19bf5a03ddd41088f82c02338297231",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Processing inline DATALINES (96 lines)",
+    "NOTE: PROC REG: processed 4 job(s) in batch",
+    "NOTE: PROC FREQ"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
