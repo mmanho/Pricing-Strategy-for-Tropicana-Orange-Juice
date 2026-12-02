@@ -1,0 +1,391 @@
+                                                   The Jenner System             11:08 Wednesday, December 2, 2026     1
+
+                                                   The FREQ Procedure
+
+                                                                Cumulative    Cumulative
+                               deal    Frequency     Percent     Frequency      Percent
+                               ---------------------------------------------------------
+                                  0          75       78.13            75        78.13
+                                  1          21       21.88            96       100.00
+
+                                                                 Cumulative    Cumulative
+                               store    Frequency     Percent     Frequency      Percent
+                               ----------------------------------------------------------
+                                   2           6        6.25             6         6.25
+                                   5           6        6.25            12        12.50
+                                   8           6        6.25            18        18.75
+                                  14           6        6.25            24        25.00
+                                  32           6        6.25            30        31.25
+                                  52           6        6.25            36        37.50
+                                  62           6        6.25            42        43.75
+                                  68           6        6.25            48        50.00
+                                  71           6        6.25            54        56.25
+                                  72           6        6.25            60        62.50
+                                  93           6        6.25            66        68.75
+                                  95           6        6.25            72        75.00
+                                 111           6        6.25            78        81.25
+                                 123           6        6.25            84        87.50
+                                 124           6        6.25            90        93.75
+                                 130           6        6.25            96       100.00
+
+                                                   The Jenner System             11:08 Wednesday, December 2, 2026     2
+
+                                                  The MEANS Procedure
+
+                                               Analysis Variable : quant
+
+                                 N
+                       deal    Obs     N            Mean         Std Dev         Minimum         Maximum
+               -----------------------------------------------------------------------------------------
+                          0     75    75    3681.6933333    1070.4151881    2115.0000000    6467.0000000
+
+                          1     21    21    3907.0000000    1167.2398211    2433.0000000    6229.0000000
+               -----------------------------------------------------------------------------------------
+
+
+                                                   The Jenner System             11:08 Wednesday, December 2, 2026     3
+
+                                                  The MEANS Procedure
+
+                           N
+                store    Obs    Variable     N            Mean         Std Dev         Minimum         Maximum
+         -----------------------------------------------------------------------------------------------------
+                    2      6    quant        6    3426.3333333     611.2857488    2705.0000000    4262.0000000
+                                price        6       3.5233333       0.2804758       3.1900000       3.7900000
+
+                    5      6    quant        6    3430.3333333     446.2975091    2949.0000000    3903.0000000
+                                price        6       3.3733333       0.1834848       3.1900000       3.6900000
+
+                    8      6    quant        6    3746.6666667    1321.5267938    2343.0000000    5685.0000000
+                                price        6       3.2900000       0.2756810       2.9900000       3.6900000
+
+                   14      6    quant        6    3805.1666667    1521.3907344    2433.0000000    5709.0000000
+                                price        6       3.3900000       0.2828427       2.9900000       3.6900000
+
+                   32      6    quant        6    3249.8333333     807.0971234    2506.0000000    4602.0000000
+                                price        6       3.5566667       0.2875181       3.1900000       3.7900000
+
+                   52      6    quant        6    3532.1666667    1101.1443896    2154.0000000    5147.0000000
+                                price        6       3.4400000       0.2345208       2.9900000       3.6900000
+
+                   62      6    quant        6    4247.0000000    1601.9811485    2703.0000000    6229.0000000
+                                price        6       3.4400000       0.2664583       2.9900000       3.6900000
+
+                   68      6    quant        6    4631.1666667    1156.0232552    2921.0000000    6467.0000000
+                                price        6       3.2400000       0.1643168       2.9900000       3.4900000
+
+                   71      6    quant        6    4202.8333333    1057.1481290    3030.0000000    5908.0000000
+                                price        6       3.2233333       0.3011091       2.9900000       3.6900000
+
+                   72      6    quant        6    3625.5000000    1193.0841965    2180.0000000    5535.0000000
+                                price        6       3.3400000       0.2738613       2.9900000       3.7900000
+
+                   93      6    quant        6    3377.0000000     393.5576197    2941.0000000    3835.0000000
+                                price        6       3.2733333       0.1169045       3.1900000       3.4900000
+
+                   95      6    quant        6    3634.0000000    1397.8138646    2702.0000000    6378.0000000
+                                price        6       3.3566667       0.2804758       2.9900000       3.6900000
+
+                  111      6    quant        6    3146.6666667    1060.0374836    2115.0000000    4709.0000000
+                                price        6       3.5400000       0.2738613       3.1900000       3.7900000
+
+                  123      6    quant        6    3498.5000000     654.6240906    2644.0000000    4327.0000000
+                                price        6       3.4900000       0.2607681       3.1900000       3.7900000
+
+                  124      6    quant        6    4388.8333333    1526.8497525    2210.0000000    6204.0000000
+                                price        6       3.2900000       0.3464102       2.9900000       3.7900000
+
+                  130      6    quant        6    3753.6666667     599.6738002    2650.0000000    4427.0000000
+                                price        6       3.6900000       0.1549193       3.4900000       3.7900000
+         -----------------------------------------------------------------------------------------------------
+
+
+                                                   The Jenner System             11:08 Wednesday, December 2, 2026     4
+
+                                                  The MEANS Procedure
+
+                           N
+              quarter    Obs    Variable     N            Mean         Std Dev         Minimum         Maximum
+         -----------------------------------------------------------------------------------------------------
+                    1     24    quant       24    3571.7916667     920.8847815    2210.0000000    6229.0000000
+                                price       24       3.4441667       0.2781604       2.9900000       3.7900000
+
+                    2     24    quant       24    3918.2500000    1176.6606489    2452.0000000    6378.0000000
+                                price       24       3.3608333       0.2595635       2.9900000       3.7900000
+
+                    3     24    quant       24    3616.5833333    1061.3812542    2115.0000000    5685.0000000
+                                price       24       3.3650000       0.2722690       2.9900000       3.7900000
+
+                    4     24    quant       24    3817.2916667    1209.8936884    2150.0000000    6467.0000000
+                                price       24       3.4441667       0.2637178       2.9900000       3.7900000
+         -----------------------------------------------------------------------------------------------------
+
+
+                                                   The Jenner System             11:08 Wednesday, December 2, 2026     5
+
+                                                   The CORR Procedure
+
+                                     4  Variables:  quant    price    week     deal
+
+
+                                                   Simple Statistics
+
+                     Variable         N        Mean     Std Dev         Sum     Minimum     Maximum
+
+                     quant           96  3730.97917  1090.00323      358174  2115.00000  6467.00000
+                     price           96     3.40354     0.26739   326.74000     2.99000     3.79000
+                     week            96    50.75000    30.40949        4872     1.00000   104.00000
+                     deal            96     0.21875     0.41557    21.00000     0.00000     1.00000
+
+
+                                       Pearson Correlation Coefficients, N = 96
+                                              Prob > |r| under H0: Rho=0
+
+                                           quant         price          week          deal
+
+                             quant       1.00000      -0.55412       0.02558       0.08590
+                                                        <.0001        0.8046        0.4053
+
+                             price      -0.55412       1.00000      -0.09809       0.08674
+                                          <.0001                      0.3417        0.4007
+
+                             week        0.02558      -0.09809       1.00000      -0.24718
+                                          0.8046        0.3417                      0.0152
+
+                             deal        0.08590       0.08674      -0.24718       1.00000
+                                          0.4053        0.4007        0.0152
+
+                                                   The Jenner System             11:08 Wednesday, December 2, 2026     6
+
+                                                  The MEANS Procedure
+
+                           N
+                 Year    Obs    Variable     N            Mean         Std Dev         Minimum         Maximum
+         -----------------------------------------------------------------------------------------------------
+                 2009     51    quant       51    3729.4509804    1144.2383198    2154.0000000    6467.0000000
+                                price       51       3.4350980       0.2816478       2.9900000       3.7900000
+                                deal        51       0.2941176       0.4601790       0.0000000       1.0000000
+
+                 2010     45    quant       45    3732.7111111    1037.9815339    2115.0000000    6378.0000000
+                                price       45       3.3677778       0.2485310       2.9900000       3.7900000
+                                deal        45       0.1333333       0.3437758       0.0000000       1.0000000
+         -----------------------------------------------------------------------------------------------------
+
+
+                                                   The Jenner System             11:08 Wednesday, December 2, 2026     7
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                               Dependent Variable: quant                                                
+
+                                         Number of Observations Read        96
+                                         Number of Observations Used        96
+
+                                                  Analysis of Variance                       
+
+                                                       Sum of      Mean
+                           Source                 DF    Squares    Square   F Value    Pr > F
+                           ---------------  --------  ---------  --------  --------  --------
+                           Model                  22   54594926   2481588      3.11    0.0001
+                           Error                  73   58275244    798291                    
+                           Corrected Total        95  112870170                              
+
+                               Root MSE           893.47133    R-Square            0.4837
+                               Dependent Mean    3730.97917    Adj R-Sq            0.3281
+                               Coeff Var           23.94737
+
+                                                                                                                                                                                       
+NOTE: Model is not full rank. Least-squares solutions for the parameters are not unique. Some statistics will be misleading. A reported DF of 0 or B means that the estimate is biased.
+NOTE: The following parameters have been set to 0, since the variables are a linear combination of other variables as shown.                                                           
+end9 = Intercept                                                                                                                                                                       
+
+                                                  Parameter Estimates                           
+
+                        Variable             DF     Estimate  Standard Error   t Value  Pr > |t|
+                        -------------  --------  -----------  --------------  --------  --------
+                        Intercept             B        12188      1421.35792      8.57    <.0001
+                        price                 1  -2556.45704       397.56546     -6.43    <.0001
+                        deal                  1    335.78167       270.06400      1.24    0.2177
+                        week                  1      0.22868         4.80354      0.05    0.9622
+                        qrt1                  1   -242.20052       327.50940     -0.74    0.4620
+                        qrt2                  1    -76.34198       304.22115     -0.25    0.8026
+                        qrt3                  1   -273.80686       293.94247     -0.93    0.3547
+                        end9                  0            0               .         .         .
+                        store2                1    367.36393       465.44592      0.79    0.4325
+                        store14               1    130.14096       482.00906      0.27    0.7879
+                        store32               1    156.84477       465.53317      0.34    0.7371
+                        store52               1    154.42088       470.30368      0.33    0.7436
+                        store62               1    768.27253       489.91486      1.57    0.1212
+                        store68               1    833.54129       464.45955      1.79    0.0768
+                        store71               1    205.65505       483.38439      0.43    0.6718
+                        store72               1     82.53601       488.16583      0.17    0.8662
+                        store93               1   -310.35209       506.40819     -0.61    0.5419
+                        store95               1    105.17224       511.13797      0.21    0.8376
+                        store111              1     54.41969       501.70782      0.11    0.9139
+                        store123              1     95.71060       485.35575      0.20    0.8442
+                        store124              1    660.52524       469.54570      1.41    0.1637
+                        store130              1   1115.64142       480.98557      2.32    0.0232
+                        Holiday               1   -260.50403       247.08488     -1.05    0.2952
+                        BeforeHoliday         1    467.29995       257.90465      1.81    0.0741
+
+                                                   The REG Procedure
+                                                     Model: MODEL2                                                      
+                                                 Dependent Variable: lq                                                 
+
+                                         Number of Observations Read        96
+                                         Number of Observations Used        96
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                  22   3.77745   0.17170      3.21    <.0001
+                           Error                  73   3.90491   0.05349                    
+                           Corrected Total        95   7.68236                              
+
+                               Root MSE             0.23128    R-Square            0.4917
+                               Dependent Mean       8.18392    Adj R-Sq            0.3385
+                               Coeff Var            2.82607
+
+                                                                                                                                                                                       
+NOTE: Model is not full rank. Least-squares solutions for the parameters are not unique. Some statistics will be misleading. A reported DF of 0 or B means that the estimate is biased.
+NOTE: The following parameters have been set to 0, since the variables are a linear combination of other variables as shown.                                                           
+end9 = Intercept                                                                                                                                                                       
+
+                                                  Parameter Estimates                          
+
+                        Variable             DF    Estimate  Standard Error   t Value  Pr > |t|
+                        -------------  --------  ----------  --------------  --------  --------
+                        Intercept             B    10.91293         0.43871     24.88    <.0001
+                        lp                    1    -2.31435         0.34725     -6.66    <.0001
+                        deal                  1     0.09842         0.06991      1.41    0.1635
+                        week                  1  0.00047164         0.00124      0.38    0.7055
+                        qrt1                  1    -0.03093         0.08477     -0.36    0.7163
+                        qrt2                  1     0.00118         0.07870      0.01    0.9881
+                        qrt3                  1    -0.05224         0.07606     -0.69    0.4944
+                        end9                  0           0               .         .         .
+                        store2                1     0.11250         0.12040      0.93    0.3532
+                        store14               1  0.00021676         0.12476      0.00    0.9986
+                        store32               1     0.03649         0.12035      0.30    0.7626
+                        store52               1     0.02022         0.12172      0.17    0.8685
+                        store62               1     0.15549         0.12678      1.23    0.2240
+                        store68               1     0.19733         0.12024      1.64    0.1051
+                        store71               1     0.04057         0.12522      0.32    0.7469
+                        store72               1    -0.00403         0.12635     -0.03    0.9746
+                        store93               1    -0.07559         0.13108     -0.58    0.5659
+                        store95               1    -0.00971         0.13229     -0.07    0.9417
+                        store111              1    -0.03826         0.12969     -0.30    0.7688
+                        store123              1     0.03150         0.12558      0.25    0.8026
+                        store124              1     0.12912         0.12160      1.06    0.2918
+                        store130              1     0.31536         0.12425      2.54    0.0133
+                        Holiday               1    -0.04626         0.06392     -0.72    0.4715
+                        BeforeHoliday         1     0.14254         0.06677      2.13    0.0361
+
+                                                   The REG Procedure
+                                                     Model: MODEL3                                                      
+                                                 Dependent Variable: lq                                                 
+
+                                         Number of Observations Read        96
+                                         Number of Observations Used        96
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                  22   3.76065   0.17094      3.18    0.0001
+                           Error                  73   3.92171   0.05372                    
+                           Corrected Total        95   7.68236                              
+
+                               Root MSE             0.23178    R-Square            0.4895
+                               Dependent Mean       8.18392    Adj R-Sq            0.3357
+                               Coeff Var            2.83214
+
+                                                                                                                                                                                       
+NOTE: Model is not full rank. Least-squares solutions for the parameters are not unique. Some statistics will be misleading. A reported DF of 0 or B means that the estimate is biased.
+NOTE: The following parameters have been set to 0, since the variables are a linear combination of other variables as shown.                                                           
+end9 = Intercept                                                                                                                                                                       
+
+                                                  Parameter Estimates                           
+
+                        Variable             DF     Estimate  Standard Error   t Value  Pr > |t|
+                        -------------  --------  -----------  --------------  --------  --------
+                        Intercept             B     10.41388         0.36872     28.24    <.0001
+                        price                 1     -0.68348         0.10313     -6.63    <.0001
+                        deal                  1      0.09694         0.07006      1.38    0.1707
+                        week                  1   0.00041812         0.00125      0.34    0.7382
+                        qrt1                  1     -0.03213         0.08496     -0.38    0.7064
+                        qrt2                  1     -0.00133         0.07892     -0.02    0.9866
+                        qrt3                  1     -0.05325         0.07625     -0.70    0.4872
+                        end9                  0            0               .         .         .
+                        store2                1      0.11524         0.12074      0.95    0.3430
+                        store14               1      0.00218         0.12504      0.02    0.9861
+                        store32               1      0.04107         0.12077      0.34    0.7348
+                        store52               1      0.02139         0.12200      0.18    0.8613
+                        store62               1      0.15804         0.12709      1.24    0.2177
+                        store68               1      0.19823         0.12049      1.65    0.1042
+                        store71               1      0.04802         0.12540      0.38    0.7028
+                        store72               1  -0.00086481         0.12664     -0.01    0.9946
+                        store93               1     -0.07633         0.13137     -0.58    0.5630
+                        store95               1     -0.00524         0.13260     -0.04    0.9686
+                        store111              1     -0.03198         0.13015     -0.25    0.8066
+                        store123              1      0.03421         0.12591      0.27    0.7866
+                        store124              1      0.13539         0.12181      1.11    0.2700
+                        store130              1      0.32053         0.12478      2.57    0.0122
+                        Holiday               1     -0.04935         0.06410     -0.77    0.4439
+                        BeforeHoliday         1      0.14047         0.06690      2.10    0.0392
+
+                                                   The REG Procedure
+                                                     Model: MODEL4                                                      
+                                                 Dependent Variable: lq                                                 
+
+                                         Number of Observations Read        96
+                                         Number of Observations Used        96
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                  21   3.72881   0.17756      3.32    <.0001
+                           Error                  74   3.95355   0.05343                    
+                           Corrected Total        95   7.68236                              
+
+                               Root MSE             0.23114    R-Square            0.4854
+                               Dependent Mean       8.18392    Adj R-Sq            0.3393
+                               Coeff Var            2.82434
+
+                                                                                                                                                                                       
+NOTE: Model is not full rank. Least-squares solutions for the parameters are not unique. Some statistics will be misleading. A reported DF of 0 or B means that the estimate is biased.
+NOTE: The following parameters have been set to 0, since the variables are a linear combination of other variables as shown.                                                           
+end9 = Intercept                                                                                                                                                                       
+
+                                                  Parameter Estimates                          
+
+                        Variable             DF    Estimate  Standard Error   t Value  Pr > |t|
+                        -------------  --------  ----------  --------------  --------  --------
+                        Intercept             B    10.36734         0.36273     28.58    <.0001
+                        price                 1    -0.67647         0.10245     -6.60    <.0001
+                        deal                  1     0.09913         0.06981      1.42    0.1598
+                        week                  1  0.00038076         0.00124      0.31    0.7600
+                        qrt1                  1    -0.02611         0.08437     -0.31    0.7578
+                        qrt2                  1     0.01433         0.07604      0.19    0.8510
+                        qrt3                  1    -0.03950         0.07393     -0.53    0.5947
+                        end9                  0           0               .         .         .
+                        store2                1     0.11118         0.12030      0.92    0.3584
+                        store14               1     0.00626         0.12458      0.05    0.9601
+                        store32               1     0.04268         0.12042      0.35    0.7240
+                        store52               1     0.01709         0.12154      0.14    0.8885
+                        store62               1     0.16187         0.12664      1.28    0.2052
+                        store68               1     0.19764         0.12015      1.64    0.1042
+                        store71               1     0.05531         0.12470      0.44    0.6587
+                        store72               1     0.00430         0.12611      0.03    0.9729
+                        store93               1    -0.06882         0.13065     -0.53    0.5999
+                        store95               1    -0.00565         0.13223     -0.04    0.9661
+                        store111              1    -0.04384         0.12888     -0.34    0.7347
+                        store123              1     0.04548         0.12471      0.36    0.7164
+                        store124              1     0.15240         0.11946      1.28    0.2060
+                        store130              1     0.32731         0.12412      2.64    0.0102
+                        BeforeHoliday         1     0.14981         0.06561      2.28    0.0253
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_tropicana_pricing",
+  "source_file": "coding.sas",
+  "source_blob_sha": "25abb373ef01b7917deee53f3f1ebea100f77f76",
+  "source_commit": "83ab89c256cc3d65e92a4cb7be437ce252b63ab7",
+  "notes": "Tropicana pricing script; mydir.tropic libname replaced by a 96-row inline mock (store, week, price, quant, deal); one comment opener '*' changed to '/*' so the DATA step after it is not swallowed; analysis steps unchanged."
+}

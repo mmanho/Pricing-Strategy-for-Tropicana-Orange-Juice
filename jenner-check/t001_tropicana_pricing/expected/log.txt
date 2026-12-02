@@ -1,0 +1,314 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* mock stand-in for mydir.tropic (store week price quant deal) */
+5          data Tropic;
+6          input store week price quant deal;
+7          datalines;
+104        ;
+105        run;
+NOTE: DATA WORK.TROPIC
+
+NOTE: Processing inline DATALINES (96 lines)
+
+NOTE: The data set WORK.TROPIC has 96 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+106
+107
+108        /*lq & lp*/
+109        data Tropic;
+110        set tropic;
+111        lq=log(quant);
+112        lp=log(price);
+113        run;
+NOTE: DATA WORK.TROPIC
+
+
+NOTE: There were 96 observations read from the data set WORK.TROPIC.
+NOTE: The data set WORK.TROPIC has 96 observations and 7 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+114
+115        /*season*/
+116        data Tropic;
+117        set tropic;
+118        qrt1=0;
+119        qrt2=0;
+120        qrt3=0;
+121        if (week>=1 and week<=13) or (week>=53 and week<=65) then qrt1=1;
+122        if (week>=14 and week<=26) or (week>=66 and week<=78) then qrt2=1;
+123        if (week>=27 and week<=39) or (week>=79 and week<=91) then qrt3=1;
+124        run;
+NOTE: DATA WORK.TROPIC
+
+
+NOTE: There were 96 observations read from the data set WORK.TROPIC.
+NOTE: The data set WORK.TROPIC has 96 observations and 10 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+125
+126        /* Get frequency table of DEAL and STORE */
+127        data Tropic;
+128        set tropic;
+129        proc freq;
+NOTE: DATA WORK.TROPIC
+
+
+NOTE: There were 96 observations read from the data set WORK.TROPIC.
+NOTE: The data set WORK.TROPIC has 96 observations and 10 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+130        table deal store;
+131        run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+132
+133        /* Get descriptive statistics of sales by deal */
+134        data Tropic;
+135        set tropic;
+136        proc means;
+NOTE: DATA WORK.TROPIC
+
+
+NOTE: There were 96 observations read from the data set WORK.TROPIC.
+NOTE: The data set WORK.TROPIC has 96 observations and 10 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+137        var quant;
+138        class deal;
+139        run;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+140
+141        /* Get average sales volume and price by store */
+142        data Tropic;
+143        set tropic;
+144        proc means;
+NOTE: DATA WORK.TROPIC
+
+
+NOTE: There were 96 observations read from the data set WORK.TROPIC.
+NOTE: The data set WORK.TROPIC has 96 observations and 10 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+145        var quant price;
+146        class store;
+147        run;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+148
+149        /* Get average sales volume and price by quarter */
+150        data Tropic;
+151        set tropic;
+152        if (week>=1 and week<=13) or (week>=53 and week<=65) then quarter=1;
+153        if (week>=14 and week<=26) or (week>=66 and week<=78) then quarter=2;
+154        if (week>=27 and week<=39) or (week>=79 and week<=91) then quarter=3;
+155        if (week>=40 and week<=52) or (week>=92 and week<=104) then quarter=4;
+156        run;
+NOTE: DATA WORK.TROPIC
+
+
+NOTE: There were 96 observations read from the data set WORK.TROPIC.
+NOTE: The data set WORK.TROPIC has 96 observations and 11 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+157
+158        proc means;
+159        var quant price;
+160        class quarter;
+161        run;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+162
+163        /* Get correlation matrix of sales, price, week, and deal */
+164        data Tropic;
+165        set tropic;
+166        proc corr;
+NOTE: DATA WORK.TROPIC
+
+
+NOTE: There were 96 observations read from the data set WORK.TROPIC.
+NOTE: The data set WORK.TROPIC has 96 observations and 11 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+167        var quant price week deal;
+168        run;
+NOTE: PROC CORR data=WORK.TROPIC
+
+169
+170        /*year*/
+171        data Tropic;
+172        set tropic;
+173        Year09=0;
+174        if (week>=1 and week<=52) then Year09=1;
+175        run;
+NOTE: DATA WORK.TROPIC
+
+
+NOTE: There were 96 observations read from the data set WORK.TROPIC.
+NOTE: The data set WORK.TROPIC has 96 observations and 12 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+176
+177        data Tropic;
+178        set tropic;
+179        if (week>=1 and week<=52) then Year=2009;
+180         else Year=2010;
+181        proc means;
+NOTE: DATA WORK.TROPIC
+
+
+NOTE: There were 96 observations read from the data set WORK.TROPIC.
+NOTE: The data set WORK.TROPIC has 96 observations and 13 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+182        var quant price deal;
+183        class Year;
+184        run;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+185
+186        /*decimal*/
+187        data Tropic;
+188        set tropic;
+189        end9=0;
+190        if (MOD(price*100,10)=9) then end9=1;
+191        run;
+NOTE: DATA WORK.TROPIC
+
+
+NOTE: There were 96 observations read from the data set WORK.TROPIC.
+NOTE: The data set WORK.TROPIC has 96 observations and 14 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+192
+193        /*store*/
+194        data Tropic;
+195        set tropic;
+196        store2=0;
+197        if (store=2) then store2=1;
+198        store14=0;
+199        if (store=14) then store14=1;
+200        store32=0;
+201        if (store=32) then store32=1;
+202        store52=0;
+203        if (store=52) then store52=1;
+204        store62=0;
+205        if (store=62) then store62=1;
+206        store68=0;
+207        if (store=68) then store68=1;
+208        store71=0;
+209        if (store=71) then store71=1;
+210        store72=0;
+211        if (store=72) then store72=1;
+212        store93=0;
+213        if (store=93) then store93=1;
+214        store95=0;
+215        if (store=95) then store95=1;
+216        store111=0;
+217        if (store=111) then store111=1;
+218        store123=0;
+219        if (store=123) then store123=1;
+220        store124=0;
+221        if (store=124) then store124=1;
+222        store130=0;
+223        if (store=130) then store130=1;
+224        run;
+NOTE: DATA WORK.TROPIC
+
+
+NOTE: There were 96 observations read from the data set WORK.TROPIC.
+NOTE: The data set WORK.TROPIC has 96 observations and 28 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+225
+226        /*Holiday*/
+227        data Tropic;
+228        set tropic;
+229         if week=1 or week=3 or week=7 or week=22 or week=27
+230         or week= 36 or week=41 or week=46 or week=48
+231         or week=52 or week=53 or week= 55 or week= 59 or week=74
+232         or week=79 or week=88 or week=92 or week=97
+233         or week=99 or week=103 or week=104 then Holiday=1; else Holiday=0;
+234        run;
+NOTE: DATA WORK.TROPIC
+
+
+NOTE: There were 96 observations read from the data set WORK.TROPIC.
+NOTE: The data set WORK.TROPIC has 96 observations and 29 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+235
+236        /*One week before Holiday*/
+237        data Tropic;
+238        set tropic;
+239         if week=2 or week=6 or week=21 or week=26
+240         or week=35 or week=40 or week=45 or week=47
+241         or week=51 or week=52 or week= 54 or week= 58 or week=73
+242         or week=78 or week=87 or week=91 or week=96
+243         or week=98 or week=102 or week=103 then BeforeHoliday=1; else BeforeHoliday=0;
+244        run;
+NOTE: DATA WORK.TROPIC
+
+
+NOTE: There were 96 observations read from the data set WORK.TROPIC.
+NOTE: The data set WORK.TROPIC has 96 observations and 30 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+245
+246        proc reg;
+247        /*model quant = price deal - linear model */
+248        model quant = price deal week qrt1 qrt2 qrt3 end9 store2 store14 store32 store52 store62 store68 store71 store72 store93 store95 store111 store123 store124 store130 Holiday BeforeHoliday;
+249        /*model lq = lp deal - log-log model */
+250        model lq = lp deal week qrt1 qrt2 qrt3 end9 store2 store14 store32 store52 store62 store68 store71 store72 store93 store95 store111 store123 store124 store130 Holiday BeforeHoliday;
+251        /*model lq = price deal - semi-log models */
+252        model lq = price deal week qrt1 qrt2 qrt3 end9 store2 store14 store32 store52 store62 store68 store71 store72 store93 store95 store111 store123 store124 store130 Holiday BeforeHoliday;
+253        model lq = price deal week qrt1 qrt2 qrt3 end9 store2 store14 store32 store52 store62 store68 store71 store72 store93 store95 store111 store123 store124 store130 BeforeHoliday;
+254        run;
+NOTE: PROC REG data=WORK.TROPIC
+
+NOTE: PROC REG: processed 4 job(s) in batch
+NOTE: Model is not full rank for model MODEL1. Estimates for the following parameters are set to 0 and their degrees of freedom reported as 0:
+NOTE:   end9 = Intercept
+NOTE: Model is not full rank for model MODEL2. Estimates for the following parameters are set to 0 and their degrees of freedom reported as 0:
+NOTE:   end9 = Intercept
+NOTE: Model is not full rank for model MODEL3. Estimates for the following parameters are set to 0 and their degrees of freedom reported as 0:
+NOTE:   end9 = Intercept
+NOTE: Model is not full rank for model MODEL4. Estimates for the following parameters are set to 0 and their degrees of freedom reported as 0:
+NOTE:   end9 = Intercept
+NOTE: ODS plot written: ./ods_output/reg_diagnostics.svg
+NOTE: ODS plot written: ./ods_output/reg_residuals.svg
+NOTE: ODS plot written: ./ods_output/reg_residuals2.svg
+NOTE: ODS plot written: ./ods_output/reg_residuals3.svg
+NOTE: ODS plot written: ./ods_output/reg_residuals4.svg
+NOTE: ODS plot written: ./ods_output/reg_diagnostics1.svg
+NOTE: ODS plot written: ./ods_output/reg_residuals1.svg
+NOTE: ODS plot written: ./ods_output/reg_residuals21.svg
+NOTE: ODS plot written: ./ods_output/reg_residuals31.svg
+NOTE: ODS plot written: ./ods_output/reg_residuals41.svg
+NOTE: ODS plot written: ./ods_output/reg_diagnostics2.svg
+NOTE: ODS plot written: ./ods_output/reg_residuals5.svg
+NOTE: ODS plot written: ./ods_output/reg_residuals22.svg
+NOTE: ODS plot written: ./ods_output/reg_residuals32.svg
+NOTE: ODS plot written: ./ods_output/reg_residuals42.svg
+NOTE: ODS plot written: ./ods_output/reg_diagnostics3.svg
+NOTE: ODS plot written: ./ods_output/reg_residuals6.svg
+NOTE: ODS plot written: ./ods_output/reg_residuals23.svg
+NOTE: ODS plot written: ./ods_output/reg_residuals33.svg
+NOTE: ODS plot written: ./ods_output/reg_residuals43.svg
